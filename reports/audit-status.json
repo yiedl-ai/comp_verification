@@ -3905,6 +3905,27 @@
           "submission_evidence": "present"
         }
       ]
+    },
+    {
+      "challenge": 187,
+      "competitions": [
+        {
+          "competition": "NEUTRAL",
+          "publication": "passed",
+          "scoring": "passed",
+          "scoring_caveated_comparison_count": 0,
+          "scoring_raw_mismatch_count": 0,
+          "submission_evidence": "present"
+        },
+        {
+          "competition": "UPDOWN",
+          "publication": "passed",
+          "scoring": "passed",
+          "scoring_caveated_comparison_count": 0,
+          "scoring_raw_mismatch_count": 0,
+          "submission_evidence": "present"
+        }
+      ]
     }
   ],
   "fully_score_audited_challenges": [
@@ -4093,20 +4114,21 @@
     183,
     184,
     185,
-    186
+    186,
+    187
   ],
   "publication_audits": {
     "blocked": 0,
     "failed": 0,
-    "passed": 372,
-    "total": 372
+    "passed": 374,
+    "total": 374
   },
   "schema_version": 1,
   "scoring_audits": {
     "blocked": 0,
     "failed": 0,
-    "passed": 372,
-    "total": 372
+    "passed": 374,
+    "total": 374
   },
   "target_ready_challenges": [
     1,
@@ -4294,6 +4316,7 @@
     183,
     184,
     185,
-    186
+    186,
+    187
   ]
 }

@@ -1,0 +1,42 @@
+{
+  "chain_id": 137,
+  "challenge": 188,
+  "competitions": {
+    "NEUTRAL": {
+      "contract": "0xC8519524013348466e18fC1747d11F1feA9473fd",
+      "phase": 1,
+      "results_cid": null,
+      "submitter_count": 0
+    },
+    "UPDOWN": {
+      "contract": "0xEcB9716867f9300F2706EdbB5b81c7a0AbDC5B29",
+      "phase": 1,
+      "results_cid": null,
+      "submitter_count": 0
+    }
+  },
+  "dataset": {
+    "artifact_manifest": "manifests/dataset-artifacts/challenge-188.json",
+    "cid": "QmUCwziMtQKao9EedNZaFzupv4B9RTDghEkXyzRsCNnaka",
+    "cid_verified": true,
+    "evaluation_fixture": "data/evaluation/challenge-188.json",
+    "evaluation_symbol_count": 152
+  },
+  "observed_block": 98204816,
+  "public_key": {
+    "bytes_sha256": "91116a941c0fcf2cbb6d57975bfbccdb07bbb3c22744396f98f7e140d6d8d78a",
+    "cid": "QmcE5vGH53dLwC5eoHUjicNTo7cHMb7TnKFw5P2ZGVESiY",
+    "cid_verified": true,
+    "computed_cid": "QmcE5vGH53dLwC5eoHUjicNTo7cHMb7TnKFw5P2ZGVESiY",
+    "pem_valid": true
+  },
+  "schema_version": 1,
+  "status": "open-snapshot",
+  "submissions": {
+    "available_count": 0,
+    "cid_mismatches": [],
+    "cid_verified_count": 0,
+    "reference_count": 0,
+    "unique_cid_count": 0
+  }
+}
