@@ -1,0 +1,27 @@
+{
+  "chain_id": 137,
+  "comparison_count": 2,
+  "comparisons": [
+    {
+      "artifact": "manifests/chain/challenge-188.json",
+      "difference_count": 0,
+      "differences": [],
+      "passed": true,
+      "pinned_block": 98612504,
+      "queried_sha256": "5134f64a9b5cfe4db791a2ba2893b0a9881935fdaa839ee966637e25199ea4d2",
+      "tracked_sha256": "5134f64a9b5cfe4db791a2ba2893b0a9881935fdaa839ee966637e25199ea4d2"
+    },
+    {
+      "artifact": "manifests/datasets.json",
+      "difference_count": 0,
+      "differences": [],
+      "passed": true,
+      "pinned_block": 98612504,
+      "queried_sha256": "e7d843bbf6cb4627c7078f82c3b125b1f41a19293731c0fd896a6d7565244185",
+      "tracked_sha256": "e7d843bbf6cb4627c7078f82c3b125b1f41a19293731c0fd896a6d7565244185"
+    }
+  ],
+  "mismatch_count": 0,
+  "passed": true,
+  "schema_version": 1
+}
