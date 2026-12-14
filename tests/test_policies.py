@@ -41,6 +41,7 @@ from comp_verification.policies import (
         (186, "dynamic-evaluation-153-v1", 153),
         (187, "dynamic-evaluation-153-v1", 153),
         (188, "dynamic-evaluation-153-v1", 153),
+        (189, "dynamic-evaluation-153-v1", 153),
     ],
 )
 def test_policy_boundaries(challenge: int, policy_id: str, symbol_count: int) -> None:
@@ -49,7 +50,7 @@ def test_policy_boundaries(challenge: int, policy_id: str, symbol_count: int) ->
     assert len(policy.symbols) == symbol_count
 
 
-@pytest.mark.parametrize("challenge", [0, 189])
+@pytest.mark.parametrize("challenge", [0, 190])
 def test_dynamic_or_out_of_range_challenges_are_not_static(challenge: int) -> None:
     with pytest.raises(ValueError):
         policy_for_challenge(challenge)

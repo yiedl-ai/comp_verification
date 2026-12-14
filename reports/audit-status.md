@@ -1,7 +1,7 @@
 # Competition verification status
 
-- Scoring: 376/376 passed; 0 blocked; 0 failed
-- Publication: 376/376 passed; 0 blocked; 0 failed
+- Scoring: 378/378 passed; 0 blocked; 0 failed
+- Publication: 378/378 passed; 0 blocked; 0 failed
 
 | Challenge | NEUTRAL publication | NEUTRAL scoring | UPDOWN publication | UPDOWN scoring |
 | ---: | --- | --- | --- | --- |
@@ -193,3 +193,4 @@
 | 186 | passed | passed | passed | passed |
 | 187 | passed | passed | passed | passed |
 | 188 | passed | passed | passed | passed |
+| 189 | passed | passed | passed | passed |
